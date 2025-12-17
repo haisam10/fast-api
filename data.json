@@ -1,0 +1,38 @@
+{
+    "1": {
+        "name": "John Doe",
+        "roll": 101,
+        "department": "Computer Science",
+        "date_of_birth": "2000-05-15"
+    },
+    "2": {
+        "name": "Jane Smith",
+        "roll": 102,
+        "department": "Mathematics",
+        "date_of_birth": "1999-08-22"
+    },
+    "3": {
+        "name": "Alice Johnson",
+        "roll": 103,
+        "department": "Physics",
+        "date_of_birth": "2001-03-10"
+    },
+    "4": {
+        "name": "Bob Brown",
+        "roll": 104,
+        "department": "Chemistry",
+        "date_of_birth": "2002-11-30"
+    },
+    "5": {
+        "name": "Eve Davis",
+        "roll": 105,
+        "department": "Biology",
+        "date_of_birth": "1998-07-05"
+    },
+    "6": {
+        "name": "haisam",
+        "roll": 125,
+        "department": "cse",
+        "date_of_birth": "2025-12-17"
+    }
+}
